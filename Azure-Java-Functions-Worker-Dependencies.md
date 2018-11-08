@@ -1,4 +1,5 @@
 Following dependencies are included in the class path
+```
 [INFO] Including com.microsoft.azure.functions:azure-functions-java-library:jar:1.0.0-beta-7-SNAPSHOT in the shaded jar.
 [INFO] Including com.google.protobuf:protobuf-java:jar:3.6.1 in the shaded jar.
 [INFO] Including io.grpc:grpc-protobuf:jar:1.15.1 in the shaded jar.
@@ -30,3 +31,4 @@ Following dependencies are included in the class path
 [INFO] Including org.apache.commons:commons-lang3:jar:3.8.1 in the shaded jar.
 [INFO] Including commons-cli:commons-cli:jar:1.4 in the shaded jar.
 [INFO] Including javax.annotation:javax.annotation-api:jar:1.3.2 in the shaded jar
+```
