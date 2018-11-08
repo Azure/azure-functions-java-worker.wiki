@@ -1,4 +1,5 @@
-Following dependencies are included in the class path
+Following dependencies are included in the class path. If your function app has dependecy on any of the following libraries, version loaded by the worker takes precedence over function's lib folder
+
 ```
 [INFO] Including com.microsoft.azure.functions:azure-functions-java-library:jar:1.0.0-beta-7-SNAPSHOT in the shaded jar.
 [INFO] Including com.google.protobuf:protobuf-java:jar:3.6.1 in the shaded jar.
