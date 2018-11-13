@@ -7,7 +7,10 @@
 - Set Environment variable AZURE_FUNCTIONS_ENVIRONMENT = Development
 
 ### IntelliJ
- - To enable IntelliJ to attach to azure-functions-java-worker.jar, set Environment variable languageWorkers:java:arguments = -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005
+ - To enable IntelliJ to attach to azure-functions-java-worker.jar, set Environment variable 
+```
+languageWorkers:java:arguments=-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005
+```
  - [Add debug configuration in IntelliJ](https://stackoverflow.com/questions/21114066/attach-intellij-idea-debugger-to-a-running-java-process)
 
 ### Eclipse
