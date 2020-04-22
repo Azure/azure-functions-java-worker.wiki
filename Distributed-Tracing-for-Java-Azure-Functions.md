@@ -5,8 +5,7 @@ Distributed tracing is the equivalent of call stacks for modern cloud and micros
 Azure Monitor also offers an application map view which aggregates many transactions to show a topological view of how the systems interact, and what the average performance and error rates are.
 
 ## What is being supported by Java Azure Functions ?
-You can now see more logging details for the following requests, dependencies, logs and metrics.
-https://docs.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#autocollected-requests-dependencies-logs-and-metrics
+You can now view richer data from your function applications pertaining to the following [requests, dependencies, logs and metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#autocollected-requests-dependencies-logs-and-metrics). 
 
 ## How to enable it for Java Function Apps?
 Navigate to the functions app, go to configurations. Under Application Settings select New application setting. Add the following two application settings with below values, then click Save on the upper left. DONE!
