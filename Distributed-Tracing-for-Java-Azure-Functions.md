@@ -8,7 +8,7 @@ Azure Monitor also offers an application map view which aggregates many transact
 You can now view richer data from your function applications pertaining to the following [requests, dependencies, logs and metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/app/java-in-process-agent#autocollected-requests-dependencies-logs-and-metrics). 
 
 ## How to enable it for Java Function Apps?
-Navigate to the functions app, go to configurations. Under Application Settings select New application setting. Add the following two application settings with below values, then click Save on the upper left. DONE!
+Navigate to the functions app Overview blade, go to configurations. Under Application Settings click "+ New application setting". Add the following two application settings with below values, then click Save on the upper left. DONE!
 
 * XDT_MicrosoftApplicationInsights_Java  -> 1
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~2
@@ -18,22 +18,22 @@ Navigate to the functions app, go to configurations. Under Application Settings 
 Application Map helps you spot performance bottlenecks or failure hotspots across all components and dependencies of your distributed application.
 
 * [End-to-end transaction monitoring](https://docs.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics) - 
-Use End-to-end transaction monitoring to view one single distributed trace . This enables easy diagnose of the application component, dependency, or exception that caused a transaction slowdown or failure.
+Use end-to-end transaction monitoring to view one single distributed trace . This enables easy diagnostics for the application component, dependency, or exception that caused a transaction slowdown or failure.
 
 * [Dashboards](https://docs.microsoft.com/en-us/azure/azure-monitor/app/overview-dashboard) -
 Application Insights provides you an overview dashboard to allow quick, at-a-glance assessment of your application's health and performance. The dashboard allows you to drill-down into failures, performance etc.
 
 * [Live Stream Metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/app/live-stream) -
-Live Metrics Stream provides near-real-time performance indicators to make sure everything works as expected. Live stream can be used for various scenarios such as validate a fix while it is released, by watching performance and failure counts or watch the effect of test loads, and diagnose issues live.
+Live Metrics Stream provides near-real-time performance indicators to make sure everything works as expected. Live stream can be used for various scenarios such as to validate a fix while it is released, by watching performance and failure counts, or observing the effect of test loads, and diagnosing issues live.
 
 * [Smart Detection](https://docs.microsoft.com/en-us/azure/azure-monitor/app/proactive-diagnostics) -
-Smart detections needs no configuration and provide automatic alerts that adapt to your app's normal patterns of telemetry and trigger when there's something outside the usual pattern.
+Smart detections needs no configuration and provides automatic alerts that adapt to your app's normal patterns of telemetry and trigger when there's something outside the usual pattern.
 
 * [Metrics Explorer](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-getting-started) -
-Explore, filter, and segment aggregated data such as rates of requests, failures, and exceptions; response times, page load times.
+Explore, filter, and segment aggregated data such as rates of requests, failures, and exceptions, response times, and page load times.
 
 * [Analytics](https://docs.microsoft.com/en-us/azure/azure-monitor/log-query/log-query-overview) -
-Answer tough questions about your app's performance and usage by using this powerful query language.
+Answer tough questions about your app's performance and usage with KQL – a powerful query language.
 
 ## Few things to keep in mind:
 * This feature is currently in **private preview** for Java Azure Functions, and has a cold start implication of 8-9 seconds in the Consumption plan. 
