@@ -14,15 +14,31 @@ Navigate to the functions app, go to configurations. Under Application Settings 
 * XDT_MicrosoftApplicationInsights_Java  -> 1
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~2
  
-## What would you expect to see?
-In your Application Insights workspace, under Investigate in the left pane:
-1. Application Map blade
-2. Live Metrics blade - outgoing requests
-3. Performance blade - dependencies
+## What would you expect to see in Application Insights?
+* [Application Map](https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-map?tabs=java) -
+Application Map helps you spot performance bottlenecks or failure hotspots across all components and dependencies of your distributed application.
+
+* [End-to-end transaction monitoring](https://docs.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics) - 
+Use End-to-end transaction monitoring to view one single distributed trace . This enables easy diagnose of the application component, dependency, or exception that caused a transaction slowdown or failure.
+
+* [Dashboards](https://docs.microsoft.com/en-us/azure/azure-monitor/app/overview-dashboard) -
+Application Insights provides you an overview dashboard to allow quick, at-a-glance assessment of your application's health and performance. The dashboard allows you to drill-down into failures, performance etc.
+
+* [Live Stream Metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/app/live-stream) -
+Live Metrics Stream provides near-real-time performance indicators to make sure everything works as expected. Live stream can be used for various scenarios such as validate a fix while it is released, by watching performance and failure counts or watch the effect of test loads, and diagnose issues live.
+
+* [Smart Detection](https://docs.microsoft.com/en-us/azure/azure-monitor/app/proactive-diagnostics) -
+Smart detections needs no configuration and provide automatic alerts that adapt to your app's normal patterns of telemetry and trigger when there's something outside the usual pattern.
+
+* [Metrics Explorer](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-getting-started) -
+Explore, filter, and segment aggregated data such as rates of requests, failures, and exceptions; response times, page load times.
+
+* [Analytics](https://docs.microsoft.com/en-us/azure/azure-monitor/log-query/log-query-overview) -
+Answer tough questions about your app's performance and usage by using this powerful query language.
 
 ## Few things to keep in mind:
-* This feature is currently in private preview for Java Azure Functions, and has a cold start implication of 8-9 seconds in the Consumption plan. 
-* We would love to hear if this feature is useful for your scenario and any other feedback you may have, so we can improve different aspects of it and consider making this available out of the box with an optimized cold start if there is demand. 
+* This feature is currently in **private preview** for Java Azure Functions, and has a cold start implication of 8-9 seconds in the Consumption plan. 
+* We would love to hear if you find this feature useful for your scenario and any other feedback that you may have so as to improve on its various aspects. We will consider making this functionality available out of the box by default with an optimized cold start based on demand. 
 
 ## Feedback
 You can reach out to us with any feedback on javaazurefunctions@microsoft.com 
