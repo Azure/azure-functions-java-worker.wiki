@@ -1,35 +1,39 @@
-Following dependencies are included in the class path. If your function app has dependecy on any of the following libraries, version loaded by the worker takes precedence over function's lib folder
+Following dependencies are included in the class path. If your function app has dependency on any of the following libraries, version loaded by the worker takes precedence over function's lib folder for java 8
 
 ```
-[INFO] Including com.microsoft.azure.functions:azure-functions-java-library:jar:1.0.0-beta-7-SNAPSHOT in the shaded jar.
-[INFO] Including com.google.protobuf:protobuf-java:jar:3.6.1 in the shaded jar.
-[INFO] Including io.grpc:grpc-protobuf:jar:1.15.1 in the shaded jar.
-[INFO] Including io.grpc:grpc-core:jar:1.15.1 in the shaded jar.
-[INFO] Including io.grpc:grpc-context:jar:1.15.1 in the shaded jar.
-[INFO] Including com.google.code.gson:gson:jar:2.8.5 in the shaded jar.
-[INFO] Including com.google.errorprone:error_prone_annotations:jar:2.2.0 in the shaded jar.
-[INFO] Including com.google.code.findbugs:jsr305:jar:3.0.0 in the shaded jar.
-[INFO] Including org.codehaus.mojo:animal-sniffer-annotations:jar:1.17 in the shaded jar.
-[INFO] Including io.opencensus:opencensus-api:jar:0.12.3 in the shaded jar.
-[INFO] Including io.opencensus:opencensus-contrib-grpc-metrics:jar:0.12.3 in the shaded jar.
-[INFO] Including com.google.guava:guava:jar:26.0-jre in the shaded jar.
-[INFO] Including org.checkerframework:checker-qual:jar:2.5.2 in the shaded jar.
-[INFO] Including com.google.j2objc:j2objc-annotations:jar:1.1 in the shaded jar.
-[INFO] Including com.google.api.grpc:proto-google-common-protos:jar:1.0.0 in the shaded jar.
-[INFO] Including io.grpc:grpc-protobuf-lite:jar:1.15.1 in the shaded jar.
-[INFO] Including io.grpc:grpc-stub:jar:1.15.1 in the shaded jar.
-[INFO] Including io.grpc:grpc-netty:jar:1.15.1 in the shaded jar.
-[INFO] Including io.netty:netty-codec-http2:jar:4.1.27.Final in the shaded jar.
-[INFO] Including io.netty:netty-codec-http:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-codec:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-handler:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-buffer:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-common:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-handler-proxy:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-transport:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-resolver:jar:4.1.30.Final in the shaded jar.
-[INFO] Including io.netty:netty-codec-socks:jar:4.1.30.Final in the shaded jar.
-[INFO] Including org.apache.commons:commons-lang3:jar:3.8.1 in the shaded jar.
-[INFO] Including commons-cli:commons-cli:jar:1.4 in the shaded jar.
-[INFO] Including javax.annotation:javax.annotation-api:jar:1.3.2 in the shaded jar
+animal-sniffer-annotations-1.17.jar
+annotations-4.1.1.4.jar
+checker-qual-2.5.2.jar
+commons-cli-1.4.jar
+commons-lang3-3.9.jar
+error_prone_annotations-2.3.2.jar
+grpc-context-1.20.0.jar
+grpc-core-1.20.0.jar
+grpc-netty-1.20.0.jar
+grpc-protobuf-1.20.0.jar
+grpc-protobuf-lite-1.20.0.jar
+grpc-stub-1.20.0.jar
+gson-2.8.5.jar
+guava-26.0-jre.jar
+j2objc-annotations-1.1.jar
+javax.annotation-api-1.3.2.jar
+jna-5.3.0.jar
+jna-platform-5.3.0.jar
+jsr305-3.0.2.jar
+netty-buffer-4.1.34.Final.jar
+netty-codec-4.1.34.Final.jar
+netty-codec-http-4.1.30.Final.jar
+netty-codec-http2-4.1.34.Final.jar
+netty-codec-socks-4.1.30.Final.jar
+netty-common-4.1.34.Final.jar
+netty-handler-4.1.30.Final.jar
+netty-handler-proxy-4.1.30.Final.jar
+netty-resolver-4.1.30.Final.jar
+netty-transport-4.1.30.Final.jar
+opencensus-api-0.19.2.jar
+opencensus-contrib-grpc-metrics-0.19.2.jar
+proto-google-common-protos-1.12.0.jar
+protobuf-java-3.7.1.jar
 ```
+
+From java azure function release after 1.7.1 please refer to https://github.com/Azure/azure-functions-java-worker/issues/381
