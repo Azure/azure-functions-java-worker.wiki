@@ -5,6 +5,6 @@ For Windows plan:
     - App setting key WEBSITE_USE_PLACEHOLDER with value set to 0
 
 For Linux plan:
-- Please follow [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
+- Please set the host version 3.3.1 as by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
 
  
