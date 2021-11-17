@@ -5,6 +5,8 @@ For Windows plan:
     - App setting key WEBSITE_USE_PLACEHOLDER with value set to 0
 
 For Linux plan:
-- Please set the host version 3.3.1 as by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
-
+- Please for linux app service/elastic premium java 8 apps set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.3.1-java8-appservice by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
+- Please for linux app service/elastic premium java 11 apps set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.3.1-java11-appservice by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
+- Please for linux consumption java 8 apps set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/mesh:3.1.1-java8 by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
+- Please for linux consumption java 11 apps set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/mesh:3.1.1-java11 by following these steps [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)
  
