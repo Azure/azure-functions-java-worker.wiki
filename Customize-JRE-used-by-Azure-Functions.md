@@ -1,3 +1,5 @@
+For Mitigation for the TLS issue, please visit [here](https://github.com/Azure/azure-functions-java-worker/wiki/Mitigation-for-the-TLS-issue)
+
 For Windows plan:
 - Open Kudu: https://docs.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings#kudu
 - You can use one of the Azure JREs or you can bring you own JRE
