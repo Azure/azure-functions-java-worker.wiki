@@ -14,12 +14,12 @@ More details about this command can be find here [az functionapp config set](htt
 More info can be found at [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)  
 **(notes below image are all under releasing, will update this page once they are released)**
 - Please for linux app service/elastic premium java 8 apps
-    - V3 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java8.1-appservice
-    - V4 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java8.1-appservice  
+    - V3 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java8-appservice
+    - V4 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java8-appservice  
  
 - Please for linux app service/elastic premium java 11 apps 
-    - V3 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java11.1-appservice
-    - V4 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java11.1-appservice  
+    - V3 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java11-appservice
+    - V4 Apps: set LinuxFxVersion to DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java11-appservice  
 
 - Please for linux consumption java 8 apps set LinuxFxVersion to JAVA|8.1 
 - Please for linux consumption java 11 apps set LinuxFxVersion to JAVA|11.1 
