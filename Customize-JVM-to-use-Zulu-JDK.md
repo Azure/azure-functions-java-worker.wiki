@@ -1,7 +1,7 @@
 ### Windows plan
 - Option1: Add AppSetting Key **languageWorkers:java:defaultExecutablePath**  
-     - **java8**: set value to "C:\Program Files\Java\zulu8.54.0.21-jre8.0.292-win_x64\bin\java.exe" for jdk8  
-     - **java11**: set value to "C:\Program Files\Java\zulu11.48.21-jre11.0.11-win_x64\bin\java.exe" for jdk11
+     - **java8**: set value to "C:\Program Files\Java\zulu8.54.0.21-jre8.0.292-win_x64\bin\java.exe"  
+     - **java11**: set value to "C:\Program Files\Java\zulu11.48.21-jre11.0.11-win_x64\bin\java.exe" 
 - Option2: run command **az functionapp config set -g \<resource-group\> -n \<function name\> --java-version "< correct java version >"**  
  For ex:   
     * **java8**: `az functionapp config set -g java-functions-group-demo-mamoun-trigger -n testdemo-demo-mamoun-trigger --java-version "1.8.0_292"`   
