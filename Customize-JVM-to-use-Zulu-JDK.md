@@ -1,6 +1,12 @@
 ### Windows plan
-- Option1: Add AppSetting Key languageWorkers:java:defaultExecutablePath with value set to C:\Program Files\Java\zulu8.52.0.23-jre8.0.292-win_x64\bin\java.exe
-- Option2: run command "az functionapp config set -g \<resource-group\> -n \<function name\> --java-version "1.8.0_292"", for ex: `az functionapp config set -g java-functions-group-demo-mamoun-trigger -n testdemo-demo-mamoun-trigger --java-version "1.8.0_292"`. More details about this command can be find here [az functionapp config set](https://docs.microsoft.com/en-us/cli/azure/functionapp/config?view=azure-cli-latest#az_functionapp_config_set)
+- Option1: Add AppSetting Key **languageWorkers:java:defaultExecutablePath**  
+     - **java8**: set value to "C:\Program Files\Java\zulu8.54.0.21-jre8.0.292-win_x64\bin\java.exe" for jdk8  
+     - **java11**: set value to "set to C:\Program Files\Java\zulu11.48.21-jre11.0.11-win_x64\bin\java.exe" for jdk11
+- Option2: run command **az functionapp config set -g \<resource-group\> -n \<function name\> --java-version "< correct java version >"**  
+ For ex:   
+    * **java8**: `az functionapp config set -g java-functions-group-demo-mamoun-trigger -n testdemo-demo-mamoun-trigger --java-version "1.8.0_292"`   
+    * **java11**: `az functionapp config set -g java-functions-group-demo-mamoun-trigger -n testdemo-demo-mamoun-trigger --java-version "11.0.11"`    
+More details about this command can be find here [az functionapp config set](https://docs.microsoft.com/en-us/cli/azure/functionapp/config?view=azure-cli-latest#az_functionapp_config_set)
 - If your app is using consumption plan, you also need add following appsetting. Note: This will increase cold starts for java functions
     - App setting key WEBSITE_USE_PLACEHOLDER with value set to 0
 
