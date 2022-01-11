@@ -1,10 +1,10 @@
-### For Windows plan:
+### Windows plan
 - Option1: Add AppSetting Key languageWorkers:java:defaultExecutablePath with value set to C:\Program Files\Java\zulu8.52.0.23-jre8.0.292-win_x64\bin\java.exe
 - Option2: run command "az functionapp config set -g \<resource-group\> -n \<function name\> --java-version "1.8.0_292"", for ex: `az functionapp config set -g java-functions-group-demo-mamoun-trigger -n testdemo-demo-mamoun-trigger --java-version "1.8.0_292"`. More details about this command can be find here [az functionapp config set](https://docs.microsoft.com/en-us/cli/azure/functionapp/config?view=azure-cli-latest#az_functionapp_config_set)
 - If your app is using consumption plan, you also need add following appsetting. Note: This will increase cold starts for java functions
     - App setting key WEBSITE_USE_PLACEHOLDER with value set to 0
 
-### For Linux plan:
+### Linux plan
 More info can be found at [Manual version updates on linux](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux)  
 **(notes below image are all under releasing, will update this page once they are released)**
 - Please for linux app service/elastic premium java 8 apps
