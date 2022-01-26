@@ -2,6 +2,8 @@ In early 2022, Azure Functions will begin distributing Microsoft builds of the O
 
 Please note that bug fixes, security patches, and new features are only made available in new versions of the OpenJDK (and not often backported to previous versions). Therefore, we recommend that you only pin your Function app to an old Java version as a temporary mitigation.
 
+Notes: below approach is temporary and will be depreciated in 6 months
+
 ## Windows plan
 
 There are two methods to configure your Function app to use the Zulu binaries:
