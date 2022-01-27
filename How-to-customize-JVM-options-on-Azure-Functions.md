@@ -3,3 +3,5 @@
 * **Consumption Functions**:<br>
 Linux: Create an app setting named “languageWorkers__java__arguments” with a value of “-Dexample=true”.<br>
 Windows: Create an app setting named “languageWorkers:java:arguments” with a value of “-Dexample=true”. 
+
+More examples can be find here: https://github.com/Azure/azure-functions-java-worker/issues/474
