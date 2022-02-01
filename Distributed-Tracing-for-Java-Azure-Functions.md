@@ -10,9 +10,16 @@ You can now view richer data from your function applications pertaining to the f
 ## How to enable it for Java Function Apps?
 Navigate to the functions app Overview blade, go to configurations. Under Application Settings click "+ New application setting". Add the following two application settings with below values, then click Save on the upper left. DONE!
 
+**Windows:**
 * XDT_MicrosoftApplicationInsights_Java  -> 1
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~2
- 
+
+**Linux Dedicated**
+* ApplicationInsightsAgent_EXTENSION_VERSION -> ~3
+
+**Linux Consumption**
+* APPLICATIONINSIGHTS_ENABLE_AGENT: true
+
 ## What would you expect to see in Application Insights?
 * [Application Map](https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-map?tabs=java) -
 Application Map helps you spot performance bottlenecks or failure hotspots across all components and dependencies of your distributed application.
