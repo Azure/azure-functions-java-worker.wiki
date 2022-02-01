@@ -14,7 +14,7 @@ Navigate to the functions app Overview blade, go to configurations. Under Applic
 * XDT_MicrosoftApplicationInsights_Java  -> 1
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~2
 
-**Linux Dedicated**
+**Linux Dedicated/Premium**
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~3
 
 **Linux Consumption**
