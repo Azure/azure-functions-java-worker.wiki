@@ -43,7 +43,7 @@ Explore, filter, and segment aggregated data such as rates of requests, failures
 Answer tough questions about your app's performance and usage with KQL – a powerful query language.
 
 ## Few things to keep in mind:
-* This feature is currently in **public preview** for Java Azure Functions, and has a cold start implication of 8-9 seconds in the Consumption plan. 
+* This feature is currently in **public preview** for Java Azure Functions, and has a cold start implication of 8-9 seconds in the Windows Consumption plan. For Linux Consumption plan there will be no cold start implication. 
 * We would love to hear if you find this feature useful for your scenario and any other feedback that you may have so as to improve on its various aspects. We will consider making this functionality available out of the box by default with an optimized cold start based on demand. 
 
 ## Feedback
