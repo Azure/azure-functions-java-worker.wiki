@@ -26,14 +26,5 @@ More info can be found at [Manual version updates on linux](https://docs.microso
 
 For Functions running on an [App Service Plan](https://docs.microsoft.com/azure/azure-functions/dedicated-plan) or [Premium plan](https://docs.microsoft.com/azure/azure-functions/functions-premium-plan?tabs=portal):
 
-- Java 8
-  - Functions V3 Apps: set `LinuxFxVersion` to `DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java8-appservice`
-  - Functions V4 Apps: set `LinuxFxVersion` to `DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java8-appservice`
-- Java 11
-  - Functions V3 Apps: set `LinuxFxVersion` to `DOCKER|mcr.microsoft.com/azure-functions/java:3.4.2-java11-appservice`
-  - Functions V4 Apps: set `LinuxFxVersion` to `DOCKER|mcr.microsoft.com/azure-functions/java:4.1.2-java11-appservice` 
-
-For Functions running on a [Linux Consumption plan](https://docs.microsoft.com/azure/azure-functions/consumption-plan):
-
 - Java 8: set `LinuxFxVersion` to `JAVA|8.1`
 - Java 11: set `LinuxFxVersion` to `JAVA|11.1`
