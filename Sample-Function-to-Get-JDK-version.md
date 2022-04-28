@@ -14,18 +14,9 @@ public class Function {
                 HttpRequestMessage<Optional<String>> request,
             final ExecutionContext context) {
         context.getLogger().info("Java HTTP trigger processed a request.");
-        Map<String, String> attributes = context.getTraceContext().getAttributes();
-        context.getLogger().info("@@" + attributes);
-        context.getTraceContext().getAttributes().forEach((k, v) -> {
-
-            context.getLogger().info(k + " : " + v);
-
-        });
-        attributes.entrySet().forEach(entry -> context.getLogger().info("@@" + entry.getKey() + "::" + entry.getValue()));
-        context.getLogger().info("##" + attributes.isEmpty());
         final String javaVersion = getJavaVersion();
         context.getLogger().info("Function - HttpTriggerJavaVersion" + javaVersion);
-        return request.createResponseBuilder(HttpStatus.OK).body("HttpTriggerJavaVersion" + javaVersion).build();
+        return request.createResponseBuilder(HttpStatus.OK).body("HttpTriggerJavaVersion:: " + javaVersion).build();
     }
 
     public static String getJavaVersion() {
