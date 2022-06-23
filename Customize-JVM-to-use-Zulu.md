@@ -22,7 +22,7 @@ If your app is using Consumption plan, you will also need add an app setting nam
 
 ## Linux plan
 
-More info can be found at [Manual version updates on linux](https://docs.microsoft.com/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux). **Note:** The Docker images referenced below image are currently releasing, this page will be updated once the images are fully released.
+More info can be found at [Manual version updates on linux](https://docs.microsoft.com/azure/azure-functions/set-runtime-version?tabs=portal#manual-version-updates-on-linux).
 
 For Functions running on an [App Service Plan](https://docs.microsoft.com/azure/azure-functions/dedicated-plan), [Premium plan](https://docs.microsoft.com/azure/azure-functions/functions-premium-plan?tabs=portal) and [Consumption Plan](https://docs.microsoft.com/en-us/azure/azure-functions/consumption-plan):
 
