@@ -80,7 +80,12 @@ The `${stagingDirectory}` has value
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
 
-3. Add app setting `JAVA_OPTS` to point to the target agent in plugin `azure-functions-maven-plugin`, example: 
+3. Add appsetting to point to the target agent in plugin `azure-functions-maven-plugin`.  
+* For dedicate and premium plan: use appsetting `JAVA_OPTS`
+* For Linux consumption plan: use appsetting: `languageWorkers__java__arguments`
+* For Windows consumption plan: use appsetting: `languageWorkers:java:arguments`  
+[Reference](https://github.com/Azure/azure-functions-java-worker/wiki/How-to-customize-JVM-options-on-Azure-Functions)  
+Example: 
 ```
 <plugin>
     <groupId>com.microsoft.azure</groupId>
