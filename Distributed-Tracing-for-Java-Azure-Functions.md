@@ -42,7 +42,7 @@ Explore, filter, and segment aggregated data such as rates of requests, failures
 * [Analytics](https://docs.microsoft.com/en-us/azure/azure-monitor/log-query/log-query-overview) -
 Answer tough questions about your app's performance and usage with KQL – a powerful query language.
 
-## Customize Distribute agent
+## Customize Distribute Agent
 If you don't want to use the default version of distribute agent, you can follow below steps to point to a specific version of distribute agent. 
 1. Get the target agent jar and put it into your project directory. 
 2. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
