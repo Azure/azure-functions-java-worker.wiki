@@ -84,7 +84,7 @@ The `${stagingDirectory}` has value
 * For dedicate and premium plan: use appsetting `JAVA_OPTS`
 * For Linux consumption plan: use appsetting: `languageWorkers__java__arguments`
 * For Windows consumption plan: use appsetting: `languageWorkers:java:arguments`  
-[Reference](https://github.com/Azure/azure-functions-java-worker/wiki/How-to-customize-JVM-options-on-Azure-Functions)  
+For consumption plan this will cause cold start as it require tor restart java process. [Reference](https://github.com/Azure/azure-functions-java-worker/wiki/How-to-customize-JVM-options-on-Azure-Functions)  
 Example: 
 ```
 <plugin>
