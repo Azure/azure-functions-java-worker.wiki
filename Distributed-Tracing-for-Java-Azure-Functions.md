@@ -79,7 +79,8 @@ The `${stagingDirectory}` has value
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
 
-3. Add app setting to point to the target agent in plugin `azure-functions-maven-plugin`, example: 
+3. Add app setting to point to the target agent in plugin `azure-functions-maven-plugin`. Please note for dedicate and premium plan use appsetting `JAVA_OPTS`. For Linux consumption plan use app setting `languageWorkers__java__arguments`, for Windows consumption plan use `languageWorkers:java:arguments`. 
+Example: 
 ```
 <plugin>
     <groupId>com.microsoft.azure</groupId>
