@@ -43,6 +43,7 @@ Explore, filter, and segment aggregated data such as rates of requests, failures
 Answer tough questions about your app's performance and usage with KQL – a powerful query language.
 
 ## Customize Distribute Agent
+**Note: this approach doesn't apply to consumption plan.**  
 If you don't want to use the default version of distribute agent, you can follow below steps to point to a specific version of distribute agent. 
 1. Get the target agent jar and put it into your project directory. 
 2. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
@@ -79,8 +80,7 @@ The `${stagingDirectory}` has value
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
 
-3. Add app setting to point to the target agent in plugin `azure-functions-maven-plugin`. Please note for dedicate and premium plan use appsetting `JAVA_OPTS`. For Linux consumption plan use app setting `languageWorkers__java__arguments`, for Windows consumption plan use `languageWorkers:java:arguments`. Note: for consumption plan this will cause cold start. 
-Example: 
+3. Add app setting `JAVA_OPTS` to point to the target agent in plugin `azure-functions-maven-plugin`, example: 
 ```
 <plugin>
     <groupId>com.microsoft.azure</groupId>
