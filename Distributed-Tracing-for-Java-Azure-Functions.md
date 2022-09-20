@@ -82,7 +82,7 @@ The `${stagingDirectory}` has value
 
 3. Add appsetting to point to the target agent in plugin `azure-functions-maven-plugin`.  
 * For dedicate and premium plan: use appsetting `JAVA_OPTS`
-* For Linux consumption plan: For now Linux consumption don't support customize distribute agent version. 
+* For Linux consumption plan: _for now Linux consumption don't support customize distribute agent version._ 
 * For Windows consumption plan: use appsetting: `languageWorkers:java:arguments`  
 For consumption plan this will cause cold start as it require tor restart java process. [Reference](https://github.com/Azure/azure-functions-java-worker/wiki/How-to-customize-JVM-options-on-Azure-Functions)  
 Example: 
