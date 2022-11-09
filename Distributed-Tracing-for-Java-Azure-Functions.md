@@ -46,7 +46,8 @@ Answer tough questions about your app's performance and usage with KQL – a pow
 **Note: this approach doesn't apply to consumption plan.**  
 If you don't want to use the default version of distribute agent, you can follow below steps to point to a specific version of distribute agent. 
 1. Get the target agent jar and put it into your project directory. 
-2. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
+2. Create an empty file `functions.codeless` and put it at the same location as 1
+3. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
 ```
 <plugin>
     <artifactId>maven-resources-plugin</artifactId>
@@ -66,6 +67,7 @@ If you don't want to use the default version of distribute agent, you can follow
                         <directory>${project.basedir}</directory>
                         <includes>
                             <include>applicationinsights-agent-3.3.2-SNAPSHOT.jar</include>
+                            <include>functions.codeless</include>
                         </includes>
                     </resource>
                 </resources>
