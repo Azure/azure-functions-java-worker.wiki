@@ -45,9 +45,11 @@ Answer tough questions about your app's performance and usage with KQL – a pow
 ## Customize Distribute Agent
 **Note: this approach doesn't apply to consumption plan.**  
 If you don't want to use the default version of distribute agent, you can follow below steps to point to a specific version of distribute agent. 
-1. Get the target agent jar and put it into your project directory. 
-2. Create an empty file `functions.codeless` and put it at the same location as 1
-3. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
+
+1. Disable the the old distribute agent by removing appsettings at [here](https://learn.microsoft.com/en-us/azure/azure-monitor/app/monitor-functions#how-to-enable-distributed-tracing-for-java-function-apps). 
+2. Get the target agent jar and put it into your project directory. 
+3. Create an empty file `functions.codeless` and put it at the same location as 1
+4. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
 ```
 <plugin>
     <artifactId>maven-resources-plugin</artifactId>
@@ -82,7 +84,7 @@ The `${stagingDirectory}` has value
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
 
-3. Add appsetting to point to the target agent in plugin `azure-functions-maven-plugin`.  
+5. Add appsetting to point to the target agent in plugin `azure-functions-maven-plugin`.  
 * For dedicate and premium plan: use appsetting `JAVA_OPTS`
 * For Linux consumption plan: _for now Linux consumption don't support customize distribute agent version._ 
 * For Windows consumption plan: _for now Windows consumption don't support customize distribute agent version._ 
@@ -136,9 +138,8 @@ Example:
     </executions>
 </plugin>
 ```
-4. Redeploy the function app. 
-5. Disable the the old distribute agent by removing appsettings at [here](https://learn.microsoft.com/en-us/azure/azure-monitor/app/monitor-functions#how-to-enable-distributed-tracing-for-java-function-apps). 
-6. After all those steps, the customized applicationn insight agent will be the agent in use. 
+6. Redeploy the function app. 
+7. After all those steps, the customized applicationn insight agent will be the agent in use. 
 
 
 ## Few things to keep in mind:
