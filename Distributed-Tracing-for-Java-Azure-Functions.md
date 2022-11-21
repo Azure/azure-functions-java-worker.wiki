@@ -136,7 +136,8 @@ Example:
     </executions>
 </plugin>
 ```
-4. Redeploy the function app. The target agent should be the distributed agent that used by your function app. 
+4. Redeploy the function app. 
+5. Disable the the old distribute agent by removing appsettings at [here](https://learn.microsoft.com/en-us/azure/azure-monitor/app/monitor-functions#how-to-enable-distributed-tracing-for-java-function-apps)
 
 
 ## Few things to keep in mind:
