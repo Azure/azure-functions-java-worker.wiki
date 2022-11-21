@@ -137,7 +137,8 @@ Example:
 </plugin>
 ```
 4. Redeploy the function app. 
-5. Disable the the old distribute agent by removing appsettings at [here](https://learn.microsoft.com/en-us/azure/azure-monitor/app/monitor-functions#how-to-enable-distributed-tracing-for-java-function-apps)
+5. Disable the the old distribute agent by removing appsettings at [here](https://learn.microsoft.com/en-us/azure/azure-monitor/app/monitor-functions#how-to-enable-distributed-tracing-for-java-function-apps). 
+6. After all those steps, the customized applicationn insight agent will be the agent in use. 
 
 
 ## Few things to keep in mind:
