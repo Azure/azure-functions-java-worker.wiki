@@ -14,4 +14,4 @@ Dedicate plan (P1V2)
 > * set `JAVA_OPTS` to `-Xmx2g`: heap size is 2075918336 bytes
 <img width="554" alt="image" src="https://user-images.githubusercontent.com/89094811/213300365-2e86039d-60b8-4fde-a13c-547ba39cb102.png">
 
-**The sample apply to appsetting `languageWorkers__java__arguments` on Linux consumption plan and `languageWorkers:java:arguments` on Windows consumption plan**
+**The sample apply to appsetting `languageWorkers__java__arguments` consumption plan.
