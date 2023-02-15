@@ -83,62 +83,12 @@ The `${stagingDirectory}` has value
 ```
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
+5. Redeploy the function app by running 'mvn azure-functions:deploy'.
+6. Add appsetting to point to the target agent in azure portal 
+    * For dedicate and elasticpremium plan add appsetting `JAVA_OPTS` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
+    * For consumption plan add appsetting `languageWorkers__java__arguments` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
+<img width="1020" alt="appsetting" src="https://user-images.githubusercontent.com/89094811/219189347-e33e3c7e-4f8f-4234-bde8-9d54f0b258a6.png">
 
-5. Add appsetting to point to the target agent in plugin `azure-functions-maven-plugin`.  
-* For dedicate and premium plan: use appsetting `JAVA_OPTS`
-* For Linux consumption plan: _for now Linux consumption don't support customize distribute agent version._ 
-* For Windows consumption plan: use appsetting `languageWorkers:java:arguments` 
-
-Example: 
-```
-<plugin>
-    <groupId>com.microsoft.azure</groupId>
-    <artifactId>azure-functions-maven-plugin</artifactId>
-    <version>${azure.functions.maven.plugin.version}</version>
-    <configuration>
-        <!-- function app name -->
-        <appName>${functionAppName}</appName>
-        <!-- function app resource group -->
-        <resourceGroup>java-functions-group</resourceGroup>
-        <!-- function app service plan name -->
-        <appServicePlanName>java-functions-app-service-plan</appServicePlanName>
-        <!-- function app region-->
-        <!-- refers https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details#supported-regions for all valid values -->
-        <region>westus</region>
-        <!-- function pricingTier, default to be consumption if not specified -->
-        <!-- refers https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details#supported-pricing-tiers for all valid values -->
-        <pricingTier>EP1</pricingTier>
-        <!-- Whether to disable application insights, default is false -->
-        <!-- refers https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details for all valid configurations for application insights-->
-        <!-- <disableAppInsights></disableAppInsights> -->
-        <runtime>
-            <!-- runtime os, could be windows, linux or docker-->
-            <os>linux</os>
-            <javaVersion>8</javaVersion>
-        </runtime>
-        <appSettings>
-            <property>
-                <name>FUNCTIONS_EXTENSION_VERSION</name>
-                <value>~4</value>
-            </property>
-            <property>
-                <!-- point to the agent jar inside of the deployment directory -->
-                <name>JAVA_OPTS</name>
-                <value>-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar</value>
-            </property>
-        </appSettings>
-    </configuration>
-    <executions>
-        <execution>
-            <id>package-functions</id>
-            <goals>
-                <goal>package</goal>
-            </goals>
-        </execution>
-    </executions>
-</plugin>
-```
-6. Redeploy the function app. 
 7. After all those steps, the customized applicationn insight agent will be the agent in use. 
 
 
