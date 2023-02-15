@@ -89,7 +89,7 @@ The `${stagingDirectory}` has value
 ```
 <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
 ```
-5. Redeploy the function app by running 'mvn azure-functions:deploy'.
+5. Redeploy the function app by running `mvn azure-functions:deploy`.
 6. Add appsetting to point to the target agent in azure portal 
     * For dedicate and elasticpremium plan add appsetting `JAVA_OPTS` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
     * For consumption plan add appsetting `languageWorkers__java__arguments` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
