@@ -49,11 +49,10 @@ Explore, filter, and segment aggregated data such as rates of requests, failures
 Answer tough questions about your app's performance and usage with KQL – a powerful query language.
 
 ## Customize Distribute Agent
-**Note: this approach doesn't apply to consumption plan.**  
 If you don't want to use the default version of distribute agent, you can follow below steps to point to a specific version of distribute agent. 
 
 1. Get the target agent jar and put it into your project directory. 
-2. Create an empty file `functions.codeless` and put it at the same location as 2
+2. Create an empty file `functions.codeless` and put it at the same location as 1
 3. Use maven plugin `maven-resources-plugin` to copy the agent jar into the build directory. Example: 
 ```
 <plugin>
