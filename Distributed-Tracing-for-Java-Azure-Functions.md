@@ -10,6 +10,7 @@ You can now view richer data from your function applications pertaining to the f
 ## How to enable it for Java Function Apps?
 Navigate to the functions app Overview blade, go to configurations. Under Application Settings click "+ New application setting". Add the following two application settings with below values, then click Save on the upper left. DONE!
 
+### Public Preivew 1
 **Windows:**
 * XDT_MicrosoftApplicationInsights_Java  -> 1
 * ApplicationInsightsAgent_EXTENSION_VERSION -> ~2
@@ -19,6 +20,11 @@ Navigate to the functions app Overview blade, go to configurations. Under Applic
 
 **Linux Consumption**
 * APPLICATIONINSIGHTS_ENABLE_AGENT: true
+
+### Public Preivew 2 
+(Just one single appsetting for all OS types and all skus)
+* APPLICATIONINSIGHTS_ENABLE_AGENT: true
+
 
 ## What would you expect to see in Application Insights?
 * [Application Map](https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-map?tabs=java) -
