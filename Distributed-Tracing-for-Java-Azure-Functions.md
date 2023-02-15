@@ -91,7 +91,9 @@ The `${stagingDirectory}` has value
 4. Redeploy the function app by running `mvn azure-functions:deploy`.
 5. Remove appsetting accordingly at [here](https://github.com/Azure/azure-functions-java-worker/wiki/Distributed-Tracing-for-Java-Azure-Functions#how-to-enable-it-for-java-function-apps) and Add a new appsetting to point to the target agent in azure portal 
     * For dedicate and elasticpremium plan add appsetting `JAVA_OPTS` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
-    * For consumption plan add appsetting `languageWorkers__java__arguments` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
+    * For windows consumption plan add appsetting `languageWorkers__java__arguments` with value `-javaagent:applicationinsights-agent-3.3.2-SNAPSHOT.jar`
+    * For linux consumption plan we are working to support this in feature. 
+
 <img width="1020" alt="appsetting" src="https://user-images.githubusercontent.com/89094811/219189347-e33e3c7e-4f8f-4234-bde8-9d54f0b258a6.png">
 
 6. After all those steps, the customized applicationn insight agent will be the agent in use. 
